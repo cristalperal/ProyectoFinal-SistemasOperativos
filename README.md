@@ -54,11 +54,3 @@ identificacion\_1.0\_all.deb: paquete instalable de la aplicación de identifica
 
 
 
-**Herramientas utilizadas**
-
-
-
-Ubuntu Server, Python, Systemd, UFW, SSH, Cgroups, Tmux, Netplan, VirtualBox y Dpkg.
-
-
-
