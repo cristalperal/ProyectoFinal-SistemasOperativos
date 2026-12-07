@@ -1,0 +1,10 @@
+
+Package: identificacion
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3
+Maintainer: Cristal Peralta y Laiyine Suriel <CMPM0003@ce.pucmm.edu.do>
+Description: Aplicacion de identificacion de los estudiantes
+ Muestra nuestros IDs, nombres y correos como integrantes del proyecto.

@@ -1,0 +1,24 @@
+#!/usr/bin/python3
+
+def mostrar_informacion():
+    print("----------------------------------------")
+    print("     INFORMACION DE LOS ESTUDIANTES")
+    print("----------------------------------------")
+
+    print("Estudiante 1")
+    print("ID: 10160802")
+    print("Nombre: Cristal Peralta")
+    print("Correo: CMPM0003@ce.pucmm.edu.do")
+
+    print("----------------------------------------")
+
+    print("Estudiante 2")
+    print("ID: 10160112")
+    print("Nombre: Laiyine Suriel")
+    print("Correo: LLSB0001@ce.pucmm.edu.do")
+
+    print("----------------------------------------")
+
+
+if __name__ == "__main__":
+    mostrar_informacion()
