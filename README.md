@@ -5,17 +5,6 @@
 **Diseño, Aseguramiento y Observabilidad de un Servicio Linux en Producción**
 
 
-
-
-
-**Integrantes:**
-
-Cristal Peralta – 10160802
-
-Laiyine Suriel – 10160112
-
-
-
 **Descripción del proyecto**
 
 
